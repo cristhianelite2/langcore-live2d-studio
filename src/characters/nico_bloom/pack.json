@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "nico_bloom",
+  "order": 5,
+  "accent": "#38BDF8",
+  "assetBase": "./characters/nico_bloom",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.09,
+      "offsetY": 5.5
+    }
+  },
+  "props": [],
+  "license": "All Rights Reserved",
+  "i18n": {
+    "es": {
+      "name": "Nico Bloom",
+      "studioTitle": "Estudio Nico Bloom",
+      "tagline": "Florista bardo · 32 partes",
+      "featureHint": "Cárdigan de lana, flor en el pelo y mechones con física",
+      "keywords": "nico bloom florista florist bardo cardigan flor"
+    },
+    "zh-CN": {
+      "name": "Nico Bloom",
+      "studioTitle": "Nico Bloom Studio",
+      "tagline": "花店吟游诗人 · 32 件",
+      "featureHint": "Knit cardigan and flower pin",
+      "keywords": "nico bloom florista florist bardo cardigan flor"
+    },
+    "en": {
+      "name": "Nico Bloom",
+      "studioTitle": "Nico Bloom Studio",
+      "tagline": "Florist bard · 32 parts",
+      "featureHint": "Knit cardigan and flower pin",
+      "keywords": "nico bloom florista florist bardo cardigan flor"
+    }
+  }
+}

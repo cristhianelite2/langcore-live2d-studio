@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "coral_gamer",
+  "order": 3,
+  "accent": "#F97316",
+  "assetBase": "./characters/coral_gamer",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.09,
+      "offsetY": 5.5
+    }
+  },
+  "props": [],
+  "license": "All Rights Reserved",
+  "i18n": {
+    "es": {
+      "name": "Coral",
+      "studioTitle": "Estudio Coral",
+      "tagline": "Streamer gamer · 32 partes",
+      "featureHint": "Coletas con física independiente y audífonos gamer",
+      "keywords": "coral gamer streamer coletas twin-tails audifonos"
+    },
+    "zh-CN": {
+      "name": "Coral",
+      "studioTitle": "Coral Studio",
+      "tagline": "游戏主播 · 32 件",
+      "featureHint": "Twin-tails with their own physics",
+      "keywords": "coral gamer streamer coletas twin-tails audifonos"
+    },
+    "en": {
+      "name": "Coral",
+      "studioTitle": "Coral Studio",
+      "tagline": "Gamer streamer · 32 parts",
+      "featureHint": "Twin-tails with their own physics",
+      "keywords": "coral gamer streamer coletas twin-tails audifonos"
+    }
+  }
+}

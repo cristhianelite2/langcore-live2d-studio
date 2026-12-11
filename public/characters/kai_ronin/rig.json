@@ -1,0 +1,655 @@
+{
+  "schema": 2,
+  "modelName": "kai_ronin",
+  "version": "1.0.0-gemini-nb3",
+  "canvasWidth": 864,
+  "canvasHeight": 1152,
+  "headPivot": [
+    432,
+    292
+  ],
+  "neckPivot": [
+    432,
+    318
+  ],
+  "eyeLCenter": [
+    462.0,
+    216.0
+  ],
+  "eyeRCenter": [
+    400.0,
+    217.0
+  ],
+  "mouthCenter": [
+    431.5,
+    263.0
+  ],
+  "bust": false,
+  "parts": [
+    {
+      "id": "back_hair",
+      "name": "Back Hair",
+      "nameZh": "后发",
+      "group": "hair",
+      "zIndex": 0,
+      "pivot": [
+        432.0,
+        230.0
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/kai_ronin/parts/back_hair.png",
+      "bounds": {
+        "x": 321,
+        "y": 70,
+        "w": 219,
+        "h": 275
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_R",
+      "name": "Right Arm & Sleeve",
+      "nameZh": "右臂",
+      "group": "body",
+      "zIndex": 1,
+      "pivot": [
+        326.0,
+        369.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/kai_ronin/parts/arm_R.png",
+      "bounds": {
+        "x": 136,
+        "y": 316,
+        "w": 229,
+        "h": 587
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L",
+      "name": "Left Arm & Sleeve",
+      "nameZh": "左臂",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        537.0,
+        369.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/kai_ronin/parts/arm_L.png",
+      "bounds": {
+        "x": 499,
+        "y": 316,
+        "w": 229,
+        "h": 587
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "Body",
+      "nameZh": "躯干",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        432.0,
+        318.0
+      ],
+      "meshCols": 16,
+      "meshRows": 36,
+      "src": "./characters/kai_ronin/parts/body_inner.png",
+      "bounds": {
+        "x": 233,
+        "y": 241,
+        "w": 398,
+        "h": 911
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "neck_shadow",
+      "name": "Chin Shadow",
+      "nameZh": "下颌颈影",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        432.0,
+        303.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/kai_ronin/parts/neck_shadow.png",
+      "bounds": {
+        "x": 394,
+        "y": 282,
+        "w": 76,
+        "h": 31
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "body_inner"
+    },
+    {
+      "id": "face_base",
+      "name": "Face",
+      "nameZh": "脸部底模",
+      "group": "head",
+      "zIndex": 5,
+      "pivot": [
+        432.0,
+        292.0
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/kai_ronin/parts/face_base.png",
+      "bounds": {
+        "x": 352,
+        "y": 108,
+        "w": 161,
+        "h": 198
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Right Sclera (Mask)",
+      "nameZh": "眼白（蒙版）",
+      "group": "face",
+      "zIndex": 6,
+      "pivot": [
+        400.0,
+        217.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/kai_ronin/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 378,
+        "y": 203,
+        "w": 43,
+        "h": 28
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "Right Iris",
+      "nameZh": "虹膜",
+      "group": "face",
+      "zIndex": 7,
+      "pivot": [
+        400.0,
+        217.0
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/kai_ronin/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 380,
+        "y": 203,
+        "w": 41,
+        "h": 28
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "name": "Right Highlight",
+      "nameZh": "主高光",
+      "group": "face",
+      "zIndex": 8,
+      "pivot": [
+        400.0,
+        217.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/kai_ronin/parts/eye_R_highlight_main.png",
+      "bounds": {
+        "x": 380,
+        "y": 207,
+        "w": 41,
+        "h": 23
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_starry",
+      "name": "Right Starry Eye",
+      "nameZh": "星星眼",
+      "group": "face",
+      "zIndex": 9,
+      "pivot": [
+        400.0,
+        217.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/kai_ronin/parts/eye_R_starry.png",
+      "bounds": {
+        "x": 381,
+        "y": 202,
+        "w": 39,
+        "h": 31
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "Right Upper Lash",
+      "nameZh": "上睫毛",
+      "group": "face",
+      "zIndex": 10,
+      "pivot": [
+        400.0,
+        217.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/kai_ronin/parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "x": 372,
+        "y": 201,
+        "w": 50,
+        "h": 27
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "Right Closed Smile",
+      "nameZh": "微笑闭眼",
+      "group": "face",
+      "zIndex": 11,
+      "pivot": [
+        400.0,
+        217.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/kai_ronin/parts/eye_R_closed.png",
+      "bounds": {
+        "x": 374,
+        "y": 207,
+        "w": 47,
+        "h": 23
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Left Sclera (Mask)",
+      "nameZh": "眼白（蒙版）",
+      "group": "face",
+      "zIndex": 12,
+      "pivot": [
+        462.0,
+        216.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/kai_ronin/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 443,
+        "y": 202,
+        "w": 43,
+        "h": 29
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "Left Iris",
+      "nameZh": "虹膜",
+      "group": "face",
+      "zIndex": 13,
+      "pivot": [
+        462.0,
+        216.0
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/kai_ronin/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 446,
+        "y": 202,
+        "w": 33,
+        "h": 29
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "name": "Left Highlight",
+      "nameZh": "主高光",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        462.0,
+        216.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/kai_ronin/parts/eye_L_highlight_main.png",
+      "bounds": {
+        "x": 446,
+        "y": 208,
+        "w": 33,
+        "h": 22
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_starry",
+      "name": "Left Starry Eye",
+      "nameZh": "星星眼",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        462.0,
+        216.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/kai_ronin/parts/eye_L_starry.png",
+      "bounds": {
+        "x": 447,
+        "y": 201,
+        "w": 31,
+        "h": 31
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_lashes_lower",
+      "name": "Left Lower Lash",
+      "nameZh": "下睫毛",
+      "group": "face",
+      "zIndex": 16,
+      "pivot": [
+        462.0,
+        216.0
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/kai_ronin/parts/eye_L_lashes_lower.png",
+      "bounds": {
+        "x": 460,
+        "y": 214,
+        "w": 18,
+        "h": 17
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "Left Upper Lash",
+      "nameZh": "上睫毛",
+      "group": "face",
+      "zIndex": 17,
+      "pivot": [
+        462.0,
+        216.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/kai_ronin/parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 442,
+        "y": 201,
+        "w": 49,
+        "h": 26
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Left Closed Smile",
+      "nameZh": "微笑闭眼",
+      "group": "face",
+      "zIndex": 18,
+      "pivot": [
+        462.0,
+        216.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/kai_ronin/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 443,
+        "y": 207,
+        "w": 47,
+        "h": 23
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "Mouth Cavity (Mask)",
+      "nameZh": "口腔（蒙版）",
+      "group": "face",
+      "zIndex": 19,
+      "pivot": [
+        431.5,
+        263.0
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/kai_ronin/parts/mouth_cavity.png",
+      "bounds": {
+        "x": 408,
+        "y": 256,
+        "w": 49,
+        "h": 34
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_tongue",
+      "name": "Tongue",
+      "nameZh": "舌头",
+      "group": "face",
+      "zIndex": 20,
+      "pivot": [
+        431.5,
+        263.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/kai_ronin/parts/mouth_tongue.png",
+      "bounds": {
+        "x": 411,
+        "y": 264,
+        "w": 42,
+        "h": 25
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_teeth",
+      "name": "Upper Teeth",
+      "nameZh": "上牙",
+      "group": "face",
+      "zIndex": 21,
+      "pivot": [
+        431.5,
+        263.0
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/kai_ronin/parts/mouth_teeth.png",
+      "bounds": {
+        "x": 413,
+        "y": 256,
+        "w": 38,
+        "h": 20
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "Open Lips",
+      "nameZh": "张口唇线",
+      "group": "face",
+      "zIndex": 22,
+      "pivot": [
+        431.5,
+        263.0
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/kai_ronin/parts/mouth_lip_open.png",
+      "bounds": {
+        "x": 408,
+        "y": 256,
+        "w": 49,
+        "h": 32
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_pout",
+      "name": "Pout O/U",
+      "nameZh": "嘟嘴",
+      "group": "face",
+      "zIndex": 23,
+      "pivot": [
+        431.5,
+        263.0
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/kai_ronin/parts/mouth_pout.png",
+      "bounds": {
+        "x": 415,
+        "y": 254,
+        "w": 34,
+        "h": 36
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Closed Lips",
+      "nameZh": "闭口唇线",
+      "group": "face",
+      "zIndex": 24,
+      "pivot": [
+        431.5,
+        263.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/kai_ronin/parts/mouth_closed.png",
+      "bounds": {
+        "x": 379,
+        "y": 234,
+        "w": 106,
+        "h": 59
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_R",
+      "name": "Right Eyebrow",
+      "nameZh": "右眉",
+      "group": "face",
+      "zIndex": 25,
+      "pivot": [
+        401.5,
+        201.0
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/kai_ronin/parts/brow_R.png",
+      "bounds": {
+        "x": 378,
+        "y": 190,
+        "w": 48,
+        "h": 23
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_L",
+      "name": "Left Eyebrow",
+      "nameZh": "左眉",
+      "group": "face",
+      "zIndex": 26,
+      "pivot": [
+        460.0,
+        201.0
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/kai_ronin/parts/brow_L.png",
+      "bounds": {
+        "x": 438,
+        "y": 190,
+        "w": 46,
+        "h": 23
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Bangs & Crown",
+      "nameZh": "刘海与发冠",
+      "group": "hair",
+      "zIndex": 27,
+      "pivot": [
+        432.0,
+        120.0
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/kai_ronin/parts/hair_bangs.png",
+      "bounds": {
+        "x": 323,
+        "y": 71,
+        "w": 214,
+        "h": 183
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ]
+}

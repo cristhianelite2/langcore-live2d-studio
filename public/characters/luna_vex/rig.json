@@ -1,0 +1,757 @@
+{
+  "schema": 2,
+  "modelName": "luna_vex",
+  "version": "1.0.0-gemini-nb3",
+  "canvasWidth": 864,
+  "canvasHeight": 1152,
+  "headPivot": [
+    432,
+    332
+  ],
+  "neckPivot": [
+    432,
+    358
+  ],
+  "eyeLCenter": [
+    472.0,
+    246.0
+  ],
+  "eyeRCenter": [
+    390.0,
+    246.0
+  ],
+  "mouthCenter": [
+    431.5,
+    317.5
+  ],
+  "bust": {
+    "left": [
+      481,
+      499
+    ],
+    "right": [
+      383,
+      499
+    ],
+    "radius": [
+      52,
+      58
+    ],
+    "amount": 0.6
+  },
+  "parts": [
+    {
+      "id": "back_hair",
+      "name": "Back Hair",
+      "nameZh": "后发",
+      "group": "hair",
+      "zIndex": 0,
+      "pivot": [
+        432.0,
+        260.0
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/luna_vex/parts/back_hair.png",
+      "bounds": {
+        "x": 187,
+        "y": 79,
+        "w": 490,
+        "h": 618
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_R",
+      "name": "Right Arm & Sleeve",
+      "nameZh": "右臂",
+      "group": "body",
+      "zIndex": 1,
+      "pivot": [
+        317.0,
+        427.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/luna_vex/parts/arm_R.png",
+      "bounds": {
+        "x": 128,
+        "y": 374,
+        "w": 228,
+        "h": 564
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L",
+      "name": "Left Arm & Sleeve",
+      "nameZh": "左臂",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        546.0,
+        427.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/luna_vex/parts/arm_L.png",
+      "bounds": {
+        "x": 508,
+        "y": 374,
+        "w": 228,
+        "h": 564
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "Body",
+      "nameZh": "躯干",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        432.0,
+        358.0
+      ],
+      "meshCols": 16,
+      "meshRows": 36,
+      "src": "./characters/luna_vex/parts/body_inner.png",
+      "bounds": {
+        "x": 225,
+        "y": 293,
+        "w": 414,
+        "h": 859
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "neck_shadow",
+      "name": "Chin Shadow",
+      "nameZh": "下颌颈影",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        432.0,
+        343.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/luna_vex/parts/neck_shadow.png",
+      "bounds": {
+        "x": 396,
+        "y": 322,
+        "w": 72,
+        "h": 33
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "body_inner"
+    },
+    {
+      "id": "face_base",
+      "name": "Face",
+      "nameZh": "脸部底模",
+      "group": "head",
+      "zIndex": 5,
+      "pivot": [
+        432.0,
+        332.0
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/luna_vex/parts/face_base.png",
+      "bounds": {
+        "x": 325,
+        "y": 101,
+        "w": 214,
+        "h": 246
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "nose",
+      "name": "Nose",
+      "nameZh": "鼻尖",
+      "group": "face",
+      "zIndex": 6,
+      "pivot": [
+        431.5,
+        302.0
+      ],
+      "meshCols": 2,
+      "meshRows": 2,
+      "src": "./characters/luna_vex/parts/nose.png",
+      "bounds": {
+        "x": 407,
+        "y": 292,
+        "w": 50,
+        "h": 21
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Right Sclera (Mask)",
+      "nameZh": "眼白（蒙版）",
+      "group": "face",
+      "zIndex": 7,
+      "pivot": [
+        390.0,
+        246.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/luna_vex/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 361,
+        "y": 220,
+        "w": 54,
+        "h": 49
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "Right Iris",
+      "nameZh": "虹膜",
+      "group": "face",
+      "zIndex": 8,
+      "pivot": [
+        390.0,
+        246.0
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/luna_vex/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 363,
+        "y": 229,
+        "w": 53,
+        "h": 36
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "name": "Right Highlight",
+      "nameZh": "主高光",
+      "group": "face",
+      "zIndex": 9,
+      "pivot": [
+        390.0,
+        246.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/luna_vex/parts/eye_R_highlight_main.png",
+      "bounds": {
+        "x": 363,
+        "y": 231,
+        "w": 52,
+        "h": 34
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_starry",
+      "name": "Right Starry Eye",
+      "nameZh": "星星眼",
+      "group": "face",
+      "zIndex": 10,
+      "pivot": [
+        390.0,
+        246.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/luna_vex/parts/eye_R_starry.png",
+      "bounds": {
+        "x": 364,
+        "y": 230,
+        "w": 52,
+        "h": 34
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_lashes_lower",
+      "name": "Right Lower Lash",
+      "nameZh": "下睫毛",
+      "group": "face",
+      "zIndex": 11,
+      "pivot": [
+        390.0,
+        246.0
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/luna_vex/parts/eye_R_lashes_lower.png",
+      "bounds": {
+        "x": 361,
+        "y": 243,
+        "w": 48,
+        "h": 27
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "Right Upper Lash",
+      "nameZh": "上睫毛",
+      "group": "face",
+      "zIndex": 12,
+      "pivot": [
+        390.0,
+        246.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/luna_vex/parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "x": 352,
+        "y": 219,
+        "w": 65,
+        "h": 40
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "Right Closed Smile",
+      "nameZh": "微笑闭眼",
+      "group": "face",
+      "zIndex": 13,
+      "pivot": [
+        390.0,
+        246.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/luna_vex/parts/eye_R_closed.png",
+      "bounds": {
+        "x": 352,
+        "y": 238,
+        "w": 64,
+        "h": 29
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Left Sclera (Mask)",
+      "nameZh": "眼白（蒙版）",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        472.0,
+        246.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/luna_vex/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 447,
+        "y": 219,
+        "w": 55,
+        "h": 50
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "Left Iris",
+      "nameZh": "虹膜",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        472.0,
+        246.0
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/luna_vex/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 446,
+        "y": 227,
+        "w": 56,
+        "h": 42
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "name": "Left Highlight",
+      "nameZh": "主高光",
+      "group": "face",
+      "zIndex": 16,
+      "pivot": [
+        472.0,
+        246.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/luna_vex/parts/eye_L_highlight_main.png",
+      "bounds": {
+        "x": 448,
+        "y": 231,
+        "w": 52,
+        "h": 38
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_starry",
+      "name": "Left Starry Eye",
+      "nameZh": "星星眼",
+      "group": "face",
+      "zIndex": 17,
+      "pivot": [
+        472.0,
+        246.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/luna_vex/parts/eye_L_starry.png",
+      "bounds": {
+        "x": 448,
+        "y": 225,
+        "w": 53,
+        "h": 43
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_lashes_lower",
+      "name": "Left Lower Lash",
+      "nameZh": "下睫毛",
+      "group": "face",
+      "zIndex": 18,
+      "pivot": [
+        472.0,
+        246.0
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/luna_vex/parts/eye_L_lashes_lower.png",
+      "bounds": {
+        "x": 456,
+        "y": 251,
+        "w": 32,
+        "h": 19
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "Left Upper Lash",
+      "nameZh": "上睫毛",
+      "group": "face",
+      "zIndex": 19,
+      "pivot": [
+        472.0,
+        246.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/luna_vex/parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 449,
+        "y": 219,
+        "w": 62,
+        "h": 42
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Left Closed Smile",
+      "nameZh": "微笑闭眼",
+      "group": "face",
+      "zIndex": 20,
+      "pivot": [
+        472.0,
+        246.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/luna_vex/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 448,
+        "y": 235,
+        "w": 63,
+        "h": 32
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "Mouth Cavity (Mask)",
+      "nameZh": "口腔（蒙版）",
+      "group": "face",
+      "zIndex": 21,
+      "pivot": [
+        431.5,
+        317.5
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/luna_vex/parts/mouth_cavity.png",
+      "bounds": {
+        "x": 406,
+        "y": 290,
+        "w": 52,
+        "h": 38
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_tongue",
+      "name": "Tongue",
+      "nameZh": "舌头",
+      "group": "face",
+      "zIndex": 22,
+      "pivot": [
+        431.5,
+        317.5
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/luna_vex/parts/mouth_tongue.png",
+      "bounds": {
+        "x": 409,
+        "y": 299,
+        "w": 46,
+        "h": 27
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_teeth",
+      "name": "Upper Teeth",
+      "nameZh": "上牙",
+      "group": "face",
+      "zIndex": 23,
+      "pivot": [
+        431.5,
+        317.5
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/luna_vex/parts/mouth_teeth.png",
+      "bounds": {
+        "x": 414,
+        "y": 290,
+        "w": 36,
+        "h": 19
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "Open Lips",
+      "nameZh": "张口唇线",
+      "group": "face",
+      "zIndex": 24,
+      "pivot": [
+        431.5,
+        317.5
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/luna_vex/parts/mouth_lip_open.png",
+      "bounds": {
+        "x": 406,
+        "y": 290,
+        "w": 52,
+        "h": 35
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_pout",
+      "name": "Pout O/U",
+      "nameZh": "嘟嘴",
+      "group": "face",
+      "zIndex": 25,
+      "pivot": [
+        431.5,
+        317.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/luna_vex/parts/mouth_pout.png",
+      "bounds": {
+        "x": 413,
+        "y": 286,
+        "w": 38,
+        "h": 40
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Closed Lips",
+      "nameZh": "闭口唇线",
+      "group": "face",
+      "zIndex": 26,
+      "pivot": [
+        431.5,
+        317.5
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/luna_vex/parts/mouth_closed.png",
+      "bounds": {
+        "x": 379,
+        "y": 303,
+        "w": 106,
+        "h": 30
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_R",
+      "name": "Right Eyebrow",
+      "nameZh": "右眉",
+      "group": "face",
+      "zIndex": 27,
+      "pivot": [
+        390.0,
+        210.0
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/luna_vex/parts/brow_R.png",
+      "bounds": {
+        "x": 361,
+        "y": 200,
+        "w": 56,
+        "h": 22
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_L",
+      "name": "Left Eyebrow",
+      "nameZh": "左眉",
+      "group": "face",
+      "zIndex": 28,
+      "pivot": [
+        474.0,
+        210.5
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/luna_vex/parts/brow_L.png",
+      "bounds": {
+        "x": 446,
+        "y": 200,
+        "w": 57,
+        "h": 22
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_R",
+      "name": "Right Side Hair",
+      "nameZh": "侧发",
+      "group": "hair",
+      "zIndex": 29,
+      "pivot": [
+        362.0,
+        186.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/luna_vex/parts/hair_side_R.png",
+      "bounds": {
+        "x": 327,
+        "y": 178,
+        "w": 70,
+        "h": 332
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_L",
+      "name": "Left Side Hair",
+      "nameZh": "侧发",
+      "group": "hair",
+      "zIndex": 30,
+      "pivot": [
+        501.0,
+        190.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/luna_vex/parts/hair_side_L.png",
+      "bounds": {
+        "x": 466,
+        "y": 182,
+        "w": 70,
+        "h": 328
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Bangs & Crown",
+      "nameZh": "刘海与发冠",
+      "group": "hair",
+      "zIndex": 31,
+      "pivot": [
+        432.0,
+        108.0
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/luna_vex/parts/hair_bangs.png",
+      "bounds": {
+        "x": 307,
+        "y": 42,
+        "w": 250,
+        "h": 251
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ]
+}

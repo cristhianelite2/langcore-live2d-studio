@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "kai_ronin",
+  "order": 4,
+  "accent": "#DC2626",
+  "assetBase": "./characters/kai_ronin",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.09,
+      "offsetY": 5.5
+    }
+  },
+  "props": [],
+  "license": "All Rights Reserved",
+  "i18n": {
+    "es": {
+      "name": "Kai Ronin",
+      "studioTitle": "Estudio Kai Ronin",
+      "tagline": "Samurái cyber · 28 partes",
+      "featureHint": "Haori con olas y borla roja",
+      "keywords": "kai ronin samurai cyber haori"
+    },
+    "zh-CN": {
+      "name": "Kai Ronin",
+      "studioTitle": "Kai Ronin Studio",
+      "tagline": "赛博武士 · 28 件",
+      "featureHint": "Wave haori and red tassel",
+      "keywords": "kai ronin samurai cyber haori"
+    },
+    "en": {
+      "name": "Kai Ronin",
+      "studioTitle": "Kai Ronin Studio",
+      "tagline": "Cyber samurai · 28 parts",
+      "featureHint": "Wave haori and red tassel",
+      "keywords": "kai ronin samurai cyber haori"
+    }
+  }
+}

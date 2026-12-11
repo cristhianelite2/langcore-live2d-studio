@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "luna_vex",
+  "order": 2,
+  "accent": "#8B5CF6",
+  "assetBase": "./characters/luna_vex",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.09,
+      "offsetY": 5.5
+    }
+  },
+  "props": [],
+  "license": "All Rights Reserved",
+  "i18n": {
+    "es": {
+      "name": "Luna Vex",
+      "studioTitle": "Estudio Luna Vex",
+      "tagline": "Bruja tecnológica · 32 partes",
+      "featureHint": "Capa de estrellas y amuleto de luna con física",
+      "keywords": "luna vex bruja witch luna moon estrellas"
+    },
+    "zh-CN": {
+      "name": "Luna Vex",
+      "studioTitle": "Luna Vex Studio",
+      "tagline": "赛博科技魔女 · 32 件",
+      "featureHint": "Star cloak and moon charm",
+      "keywords": "luna vex bruja witch luna moon estrellas"
+    },
+    "en": {
+      "name": "Luna Vex",
+      "studioTitle": "Luna Vex Studio",
+      "tagline": "Cyber tech-witch · 32 parts",
+      "featureHint": "Star cloak and moon charm",
+      "keywords": "luna vex bruja witch luna moon estrellas"
+    }
+  }
+}

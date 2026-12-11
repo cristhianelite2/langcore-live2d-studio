@@ -1,0 +1,757 @@
+{
+  "schema": 2,
+  "modelName": "coral_gamer",
+  "version": "1.0.0-gemini-nb3",
+  "canvasWidth": 864,
+  "canvasHeight": 1152,
+  "headPivot": [
+    432,
+    369
+  ],
+  "neckPivot": [
+    432,
+    395
+  ],
+  "eyeLCenter": [
+    475.0,
+    250.0
+  ],
+  "eyeRCenter": [
+    388.0,
+    249.0
+  ],
+  "mouthCenter": [
+    431.5,
+    341.5
+  ],
+  "bust": {
+    "left": [
+      481,
+      596
+    ],
+    "right": [
+      383,
+      596
+    ],
+    "radius": [
+      52,
+      58
+    ],
+    "amount": 0.6
+  },
+  "parts": [
+    {
+      "id": "back_hair",
+      "name": "Back Hair",
+      "nameZh": "后发",
+      "group": "hair",
+      "zIndex": 0,
+      "pivot": [
+        432.0,
+        264.0
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/coral_gamer/parts/back_hair.png",
+      "bounds": {
+        "x": 288,
+        "y": 79,
+        "w": 288,
+        "h": 317
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_R",
+      "name": "Right Arm & Sleeve",
+      "nameZh": "右臂",
+      "group": "body",
+      "zIndex": 1,
+      "pivot": [
+        308.0,
+        434.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/coral_gamer/parts/arm_R.png",
+      "bounds": {
+        "x": 93,
+        "y": 381,
+        "w": 254,
+        "h": 567
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L",
+      "name": "Left Arm & Sleeve",
+      "nameZh": "左臂",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        555.0,
+        434.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/coral_gamer/parts/arm_L.png",
+      "bounds": {
+        "x": 517,
+        "y": 381,
+        "w": 254,
+        "h": 566
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "Body",
+      "nameZh": "躯干",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        432.0,
+        395.0
+      ],
+      "meshCols": 16,
+      "meshRows": 36,
+      "src": "./characters/coral_gamer/parts/body_inner.png",
+      "bounds": {
+        "x": 232,
+        "y": 313,
+        "w": 401,
+        "h": 839
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "neck_shadow",
+      "name": "Chin Shadow",
+      "nameZh": "下颌颈影",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        432.0,
+        380.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/coral_gamer/parts/neck_shadow.png",
+      "bounds": {
+        "x": 376,
+        "y": 359,
+        "w": 113,
+        "h": 43
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "body_inner"
+    },
+    {
+      "id": "face_base",
+      "name": "Face",
+      "nameZh": "脸部底模",
+      "group": "head",
+      "zIndex": 5,
+      "pivot": [
+        432.0,
+        369.0
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/coral_gamer/parts/face_base.png",
+      "bounds": {
+        "x": 322,
+        "y": 97,
+        "w": 220,
+        "h": 286
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "nose",
+      "name": "Nose",
+      "nameZh": "鼻尖",
+      "group": "face",
+      "zIndex": 6,
+      "pivot": [
+        432.0,
+        309.0
+      ],
+      "meshCols": 2,
+      "meshRows": 2,
+      "src": "./characters/coral_gamer/parts/nose.png",
+      "bounds": {
+        "x": 405,
+        "y": 299,
+        "w": 55,
+        "h": 21
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Right Sclera (Mask)",
+      "nameZh": "眼白（蒙版）",
+      "group": "face",
+      "zIndex": 7,
+      "pivot": [
+        388.0,
+        249.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/coral_gamer/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 359,
+        "y": 221,
+        "w": 56,
+        "h": 53
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "Right Iris",
+      "nameZh": "虹膜",
+      "group": "face",
+      "zIndex": 8,
+      "pivot": [
+        388.0,
+        249.0
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/coral_gamer/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 359,
+        "y": 230,
+        "w": 57,
+        "h": 40
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "name": "Right Highlight",
+      "nameZh": "主高光",
+      "group": "face",
+      "zIndex": 9,
+      "pivot": [
+        388.0,
+        249.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/coral_gamer/parts/eye_R_highlight_main.png",
+      "bounds": {
+        "x": 361,
+        "y": 233,
+        "w": 53,
+        "h": 36
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_starry",
+      "name": "Right Starry Eye",
+      "nameZh": "星星眼",
+      "group": "face",
+      "zIndex": 10,
+      "pivot": [
+        388.0,
+        249.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/coral_gamer/parts/eye_R_starry.png",
+      "bounds": {
+        "x": 360,
+        "y": 231,
+        "w": 54,
+        "h": 38
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_lashes_lower",
+      "name": "Right Lower Lash",
+      "nameZh": "下睫毛",
+      "group": "face",
+      "zIndex": 11,
+      "pivot": [
+        388.0,
+        249.0
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/coral_gamer/parts/eye_R_lashes_lower.png",
+      "bounds": {
+        "x": 359,
+        "y": 247,
+        "w": 49,
+        "h": 27
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "Right Upper Lash",
+      "nameZh": "上睫毛",
+      "group": "face",
+      "zIndex": 12,
+      "pivot": [
+        388.0,
+        249.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/coral_gamer/parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "x": 350,
+        "y": 221,
+        "w": 66,
+        "h": 42
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "Right Closed Smile",
+      "nameZh": "微笑闭眼",
+      "group": "face",
+      "zIndex": 13,
+      "pivot": [
+        388.0,
+        249.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/coral_gamer/parts/eye_R_closed.png",
+      "bounds": {
+        "x": 351,
+        "y": 241,
+        "w": 64,
+        "h": 29
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Left Sclera (Mask)",
+      "nameZh": "眼白（蒙版）",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        475.0,
+        250.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/coral_gamer/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 449,
+        "y": 222,
+        "w": 56,
+        "h": 52
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "Left Iris",
+      "nameZh": "虹膜",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        475.0,
+        250.0
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/coral_gamer/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 448,
+        "y": 231,
+        "w": 57,
+        "h": 40
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "name": "Left Highlight",
+      "nameZh": "主高光",
+      "group": "face",
+      "zIndex": 16,
+      "pivot": [
+        475.0,
+        250.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/coral_gamer/parts/eye_L_highlight_main.png",
+      "bounds": {
+        "x": 450,
+        "y": 233,
+        "w": 53,
+        "h": 37
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_starry",
+      "name": "Left Starry Eye",
+      "nameZh": "星星眼",
+      "group": "face",
+      "zIndex": 17,
+      "pivot": [
+        475.0,
+        250.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/coral_gamer/parts/eye_L_starry.png",
+      "bounds": {
+        "x": 450,
+        "y": 231,
+        "w": 54,
+        "h": 39
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_lashes_lower",
+      "name": "Left Lower Lash",
+      "nameZh": "下睫毛",
+      "group": "face",
+      "zIndex": 18,
+      "pivot": [
+        475.0,
+        250.0
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/coral_gamer/parts/eye_L_lashes_lower.png",
+      "bounds": {
+        "x": 456,
+        "y": 248,
+        "w": 48,
+        "h": 26
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "Left Upper Lash",
+      "nameZh": "上睫毛",
+      "group": "face",
+      "zIndex": 19,
+      "pivot": [
+        475.0,
+        250.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/coral_gamer/parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 447,
+        "y": 221,
+        "w": 67,
+        "h": 43
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Left Closed Smile",
+      "nameZh": "微笑闭眼",
+      "group": "face",
+      "zIndex": 20,
+      "pivot": [
+        475.0,
+        250.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/coral_gamer/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 449,
+        "y": 241,
+        "w": 64,
+        "h": 30
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "Mouth Cavity (Mask)",
+      "nameZh": "口腔（蒙版）",
+      "group": "face",
+      "zIndex": 21,
+      "pivot": [
+        431.5,
+        341.5
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/coral_gamer/parts/mouth_cavity.png",
+      "bounds": {
+        "x": 405,
+        "y": 295,
+        "w": 54,
+        "h": 39
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_tongue",
+      "name": "Tongue",
+      "nameZh": "舌头",
+      "group": "face",
+      "zIndex": 22,
+      "pivot": [
+        431.5,
+        341.5
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/coral_gamer/parts/mouth_tongue.png",
+      "bounds": {
+        "x": 408,
+        "y": 305,
+        "w": 48,
+        "h": 28
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_teeth",
+      "name": "Upper Teeth",
+      "nameZh": "上牙",
+      "group": "face",
+      "zIndex": 23,
+      "pivot": [
+        431.5,
+        341.5
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/coral_gamer/parts/mouth_teeth.png",
+      "bounds": {
+        "x": 412,
+        "y": 296,
+        "w": 40,
+        "h": 19
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "Open Lips",
+      "nameZh": "张口唇线",
+      "group": "face",
+      "zIndex": 24,
+      "pivot": [
+        431.5,
+        341.5
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/coral_gamer/parts/mouth_lip_open.png",
+      "bounds": {
+        "x": 405,
+        "y": 295,
+        "w": 54,
+        "h": 35
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_pout",
+      "name": "Pout O/U",
+      "nameZh": "嘟嘴",
+      "group": "face",
+      "zIndex": 25,
+      "pivot": [
+        431.5,
+        341.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/coral_gamer/parts/mouth_pout.png",
+      "bounds": {
+        "x": 413,
+        "y": 294,
+        "w": 38,
+        "h": 40
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Closed Lips",
+      "nameZh": "闭口唇线",
+      "group": "face",
+      "zIndex": 26,
+      "pivot": [
+        431.5,
+        341.5
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/coral_gamer/parts/mouth_closed.png",
+      "bounds": {
+        "x": 379,
+        "y": 314,
+        "w": 106,
+        "h": 56
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_R",
+      "name": "Right Eyebrow",
+      "nameZh": "右眉",
+      "group": "face",
+      "zIndex": 27,
+      "pivot": [
+        389.0,
+        213.0
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/coral_gamer/parts/brow_R.png",
+      "bounds": {
+        "x": 361,
+        "y": 202,
+        "w": 57,
+        "h": 23
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_L",
+      "name": "Left Eyebrow",
+      "nameZh": "左眉",
+      "group": "face",
+      "zIndex": 28,
+      "pivot": [
+        475.0,
+        213.0
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/coral_gamer/parts/brow_L.png",
+      "bounds": {
+        "x": 446,
+        "y": 202,
+        "w": 59,
+        "h": 23
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_R",
+      "name": "Right Side Hair",
+      "nameZh": "侧发",
+      "group": "hair",
+      "zIndex": 29,
+      "pivot": [
+        309.0,
+        106.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/coral_gamer/parts/hair_side_R.png",
+      "bounds": {
+        "x": 233,
+        "y": 98,
+        "w": 153,
+        "h": 285
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_L",
+      "name": "Left Side Hair",
+      "nameZh": "侧发",
+      "group": "hair",
+      "zIndex": 30,
+      "pivot": [
+        554.0,
+        106.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/coral_gamer/parts/hair_side_L.png",
+      "bounds": {
+        "x": 478,
+        "y": 97,
+        "w": 153,
+        "h": 286
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Bangs & Crown",
+      "nameZh": "刘海与发冠",
+      "group": "hair",
+      "zIndex": 31,
+      "pivot": [
+        432.0,
+        137.0
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/coral_gamer/parts/hair_bangs.png",
+      "bounds": {
+        "x": 314,
+        "y": 79,
+        "w": 236,
+        "h": 218
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ]
+}

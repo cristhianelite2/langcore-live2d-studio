@@ -1,0 +1,743 @@
+{
+  "schema": 2,
+  "modelName": "nico_bloom",
+  "version": "1.0.0-gemini-nb3",
+  "canvasWidth": 864,
+  "canvasHeight": 1152,
+  "headPivot": [
+    432,
+    356
+  ],
+  "neckPivot": [
+    432,
+    382
+  ],
+  "eyeLCenter": [
+    468.0,
+    234.0
+  ],
+  "eyeRCenter": [
+    395.0,
+    233.0
+  ],
+  "mouthCenter": [
+    431.5,
+    318.0
+  ],
+  "bust": false,
+  "parts": [
+    {
+      "id": "back_hair",
+      "name": "Back Hair",
+      "nameZh": "后发",
+      "group": "hair",
+      "zIndex": 0,
+      "pivot": [
+        432.0,
+        248.0
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/nico_bloom/parts/back_hair.png",
+      "bounds": {
+        "x": 310,
+        "y": 82,
+        "w": 249,
+        "h": 263
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_R",
+      "name": "Right Arm & Sleeve",
+      "nameZh": "右臂",
+      "group": "body",
+      "zIndex": 1,
+      "pivot": [
+        305.0,
+        417.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/nico_bloom/parts/arm_R.png",
+      "bounds": {
+        "x": 160,
+        "y": 364,
+        "w": 184,
+        "h": 615
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L",
+      "name": "Left Arm & Sleeve",
+      "nameZh": "左臂",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        558.0,
+        417.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/nico_bloom/parts/arm_L.png",
+      "bounds": {
+        "x": 520,
+        "y": 364,
+        "w": 184,
+        "h": 615
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "Body",
+      "nameZh": "躯干",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        432.0,
+        382.0
+      ],
+      "meshCols": 16,
+      "meshRows": 36,
+      "src": "./characters/nico_bloom/parts/body_inner.png",
+      "bounds": {
+        "x": 255,
+        "y": 282,
+        "w": 354,
+        "h": 870
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "neck_shadow",
+      "name": "Chin Shadow",
+      "nameZh": "下颌颈影",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        432.0,
+        367.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/nico_bloom/parts/neck_shadow.png",
+      "bounds": {
+        "x": 403,
+        "y": 346,
+        "w": 59,
+        "h": 43
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "body_inner"
+    },
+    {
+      "id": "face_base",
+      "name": "Face",
+      "nameZh": "脸部底模",
+      "group": "head",
+      "zIndex": 5,
+      "pivot": [
+        432.0,
+        356.0
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/nico_bloom/parts/face_base.png",
+      "bounds": {
+        "x": 340,
+        "y": 109,
+        "w": 184,
+        "h": 261
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "nose",
+      "name": "Nose",
+      "nameZh": "鼻尖",
+      "group": "face",
+      "zIndex": 6,
+      "pivot": [
+        430.5,
+        268.5
+      ],
+      "meshCols": 2,
+      "meshRows": 2,
+      "src": "./characters/nico_bloom/parts/nose.png",
+      "bounds": {
+        "x": 422,
+        "y": 257,
+        "w": 18,
+        "h": 24
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Right Sclera (Mask)",
+      "nameZh": "眼白（蒙版）",
+      "group": "face",
+      "zIndex": 7,
+      "pivot": [
+        395.0,
+        233.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/nico_bloom/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 369,
+        "y": 219,
+        "w": 50,
+        "h": 32
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "Right Iris",
+      "nameZh": "虹膜",
+      "group": "face",
+      "zIndex": 8,
+      "pivot": [
+        395.0,
+        233.0
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/nico_bloom/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 369,
+        "y": 219,
+        "w": 51,
+        "h": 31
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "name": "Right Highlight",
+      "nameZh": "主高光",
+      "group": "face",
+      "zIndex": 9,
+      "pivot": [
+        395.0,
+        233.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/nico_bloom/parts/eye_R_highlight_main.png",
+      "bounds": {
+        "x": 370,
+        "y": 221,
+        "w": 48,
+        "h": 28
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_starry",
+      "name": "Right Starry Eye",
+      "nameZh": "星星眼",
+      "group": "face",
+      "zIndex": 10,
+      "pivot": [
+        395.0,
+        233.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/nico_bloom/parts/eye_R_starry.png",
+      "bounds": {
+        "x": 371,
+        "y": 218,
+        "w": 46,
+        "h": 31
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_lashes_lower",
+      "name": "Right Lower Lash",
+      "nameZh": "下睫毛",
+      "group": "face",
+      "zIndex": 11,
+      "pivot": [
+        395.0,
+        233.0
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/nico_bloom/parts/eye_R_lashes_lower.png",
+      "bounds": {
+        "x": 370,
+        "y": 229,
+        "w": 41,
+        "h": 23
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "Right Upper Lash",
+      "nameZh": "上睫毛",
+      "group": "face",
+      "zIndex": 12,
+      "pivot": [
+        395.0,
+        233.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/nico_bloom/parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "x": 364,
+        "y": 215,
+        "w": 54,
+        "h": 30
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "Right Closed Smile",
+      "nameZh": "微笑闭眼",
+      "group": "face",
+      "zIndex": 13,
+      "pivot": [
+        395.0,
+        233.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/nico_bloom/parts/eye_R_closed.png",
+      "bounds": {
+        "x": 368,
+        "y": 224,
+        "w": 50,
+        "h": 23
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Left Sclera (Mask)",
+      "nameZh": "眼白（蒙版）",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        468.0,
+        234.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/nico_bloom/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 445,
+        "y": 220,
+        "w": 50,
+        "h": 31
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "Left Iris",
+      "nameZh": "虹膜",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        468.0,
+        234.0
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/nico_bloom/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 445,
+        "y": 220,
+        "w": 49,
+        "h": 31
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "name": "Left Highlight",
+      "nameZh": "主高光",
+      "group": "face",
+      "zIndex": 16,
+      "pivot": [
+        468.0,
+        234.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/nico_bloom/parts/eye_L_highlight_main.png",
+      "bounds": {
+        "x": 446,
+        "y": 221,
+        "w": 47,
+        "h": 29
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_starry",
+      "name": "Left Starry Eye",
+      "nameZh": "星星眼",
+      "group": "face",
+      "zIndex": 17,
+      "pivot": [
+        468.0,
+        234.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/nico_bloom/parts/eye_L_starry.png",
+      "bounds": {
+        "x": 446,
+        "y": 219,
+        "w": 47,
+        "h": 31
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_lashes_lower",
+      "name": "Left Lower Lash",
+      "nameZh": "下睫毛",
+      "group": "face",
+      "zIndex": 18,
+      "pivot": [
+        468.0,
+        234.0
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/nico_bloom/parts/eye_L_lashes_lower.png",
+      "bounds": {
+        "x": 454,
+        "y": 234,
+        "w": 29,
+        "h": 18
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "Left Upper Lash",
+      "nameZh": "上睫毛",
+      "group": "face",
+      "zIndex": 19,
+      "pivot": [
+        468.0,
+        234.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/nico_bloom/parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 445,
+        "y": 215,
+        "w": 55,
+        "h": 31
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Left Closed Smile",
+      "nameZh": "微笑闭眼",
+      "group": "face",
+      "zIndex": 20,
+      "pivot": [
+        468.0,
+        234.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/nico_bloom/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 446,
+        "y": 224,
+        "w": 50,
+        "h": 23
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "Mouth Cavity (Mask)",
+      "nameZh": "口腔（蒙版）",
+      "group": "face",
+      "zIndex": 21,
+      "pivot": [
+        431.5,
+        318.0
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/nico_bloom/parts/mouth_cavity.png",
+      "bounds": {
+        "x": 403,
+        "y": 279,
+        "w": 58,
+        "h": 34
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_tongue",
+      "name": "Tongue",
+      "nameZh": "舌头",
+      "group": "face",
+      "zIndex": 22,
+      "pivot": [
+        431.5,
+        318.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/nico_bloom/parts/mouth_tongue.png",
+      "bounds": {
+        "x": 408,
+        "y": 287,
+        "w": 48,
+        "h": 25
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_teeth",
+      "name": "Upper Teeth",
+      "nameZh": "上牙",
+      "group": "face",
+      "zIndex": 23,
+      "pivot": [
+        431.5,
+        318.0
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/nico_bloom/parts/mouth_teeth.png",
+      "bounds": {
+        "x": 409,
+        "y": 279,
+        "w": 46,
+        "h": 20
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "Open Lips",
+      "nameZh": "张口唇线",
+      "group": "face",
+      "zIndex": 24,
+      "pivot": [
+        431.5,
+        318.0
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/nico_bloom/parts/mouth_lip_open.png",
+      "bounds": {
+        "x": 403,
+        "y": 279,
+        "w": 58,
+        "h": 33
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_pout",
+      "name": "Pout O/U",
+      "nameZh": "嘟嘴",
+      "group": "face",
+      "zIndex": 25,
+      "pivot": [
+        431.5,
+        318.0
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/nico_bloom/parts/mouth_pout.png",
+      "bounds": {
+        "x": 414,
+        "y": 276,
+        "w": 36,
+        "h": 36
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Closed Lips",
+      "nameZh": "闭口唇线",
+      "group": "face",
+      "zIndex": 26,
+      "pivot": [
+        431.5,
+        318.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/nico_bloom/parts/mouth_closed.png",
+      "bounds": {
+        "x": 379,
+        "y": 280,
+        "w": 106,
+        "h": 77
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_R",
+      "name": "Right Eyebrow",
+      "nameZh": "右眉",
+      "group": "face",
+      "zIndex": 27,
+      "pivot": [
+        393.5,
+        209.0
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/nico_bloom/parts/brow_R.png",
+      "bounds": {
+        "x": 366,
+        "y": 199,
+        "w": 56,
+        "h": 21
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_L",
+      "name": "Left Eyebrow",
+      "nameZh": "左眉",
+      "group": "face",
+      "zIndex": 28,
+      "pivot": [
+        467.5,
+        209.0
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/nico_bloom/parts/brow_L.png",
+      "bounds": {
+        "x": 442,
+        "y": 199,
+        "w": 53,
+        "h": 21
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_R",
+      "name": "Right Side Hair",
+      "nameZh": "侧发",
+      "group": "hair",
+      "zIndex": 29,
+      "pivot": [
+        347.0,
+        239.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/nico_bloom/parts/hair_side_R.png",
+      "bounds": {
+        "x": 321,
+        "y": 231,
+        "w": 53,
+        "h": 500
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_L",
+      "name": "Left Side Hair",
+      "nameZh": "侧发",
+      "group": "hair",
+      "zIndex": 30,
+      "pivot": [
+        514.0,
+        239.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/nico_bloom/parts/hair_side_L.png",
+      "bounds": {
+        "x": 489,
+        "y": 231,
+        "w": 52,
+        "h": 500
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Bangs & Crown",
+      "nameZh": "刘海与发冠",
+      "group": "hair",
+      "zIndex": 31,
+      "pivot": [
+        432.0,
+        104.0
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/nico_bloom/parts/hair_bangs.png",
+      "bounds": {
+        "x": 311,
+        "y": 52,
+        "w": 245,
+        "h": 195
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ]
+}
