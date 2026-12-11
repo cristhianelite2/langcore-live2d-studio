@@ -58,7 +58,7 @@ function parsePropSpec(raw: unknown, field: string): CharacterPropSpec {
     'zh-CN': asNonEmptyString(raw.label['zh-CN'], `${field}.label.zh-CN`),
     en: asNonEmptyString(raw.label.en, `${field}.label.en`),
   };
-  for (const loc of ['zh-TW', 'ja', 'ko'] as const) {
+  for (const loc of ['es', 'zh-TW', 'ja', 'ko'] as const) {
     if (typeof raw.label[loc] === 'string' && raw.label[loc].trim().length > 0) {
       label[loc] = raw.label[loc];
     }
@@ -127,7 +127,7 @@ function parseCharacterPack(raw: unknown, sourcePath: string): CharacterPack {
     'zh-CN': parseCopy(raw.i18n['zh-CN'], `${sourcePath}.i18n.zh-CN`),
     en: parseCopy(raw.i18n.en, `${sourcePath}.i18n.en`),
   };
-  for (const loc of ['zh-TW', 'ja', 'ko'] as const) {
+  for (const loc of ['es', 'zh-TW', 'ja', 'ko'] as const) {
     if (raw.i18n[loc] !== undefined) {
       i18n[loc] = parseCopy(raw.i18n[loc], `${sourcePath}.i18n.${loc}`);
     }
@@ -172,7 +172,9 @@ function envFlagEnabled(value: string | boolean | undefined): boolean {
 
 function isPackEnabled(pack: CharacterPack): boolean {
   if (pack.id === 'dafeiyu') {
-    return envFlagEnabled(import.meta.env.VITE_SHOW_DAFEIYU);
+    // Fork: shown by default; set VITE_SHOW_DAFEIYU=false to hide it again
+    const flag = import.meta.env.VITE_SHOW_DAFEIYU;
+    return flag === undefined || envFlagEnabled(flag);
   }
   return true;
 }

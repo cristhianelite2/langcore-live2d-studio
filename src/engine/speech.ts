@@ -130,6 +130,8 @@ function loadSettings(): SpeechSettings {
 function detectLang(text: string): string {
   if (/[\u3040-\u30ff]/.test(text)) return 'ja-JP';
   if (/[\u3400-\u9fff\uf900-\ufaff]/.test(text)) return 'zh-CN';
+  // Latin text: follow the UI language so Spanish isn't read with an English voice
+  if (typeof document !== 'undefined' && document.documentElement.lang.startsWith('es')) return 'es-ES';
   return 'en-US';
 }
 

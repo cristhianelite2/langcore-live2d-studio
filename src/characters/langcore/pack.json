@@ -6,7 +6,10 @@
   "assetBase": "./model",
   "rig": "rig.json",
   "avatar": {
-    "candidates": ["parts/cat_ear_L.png", "parts/face_base.png"],
+    "candidates": [
+      "parts/cat_ear_L.png",
+      "parts/face_base.png"
+    ],
     "badgeStyle": "icon"
   },
   "render": {
@@ -17,6 +20,13 @@
   },
   "license": "CC-BY-NC-ND-4.0",
   "i18n": {
+    "es": {
+      "name": "LangCore",
+      "studioTitle": "Estudio LangCore",
+      "tagline": "Chica gato cyber · 47 partes",
+      "featureHint": "Los LED de sus orejas de gato cyber laten con las expresiones",
+      "keywords": "langcore cyber orejas gato led estrellas cambiar personaje"
+    },
     "zh-CN": {
       "name": "语核酱",
       "studioTitle": "语核酱 Studio",

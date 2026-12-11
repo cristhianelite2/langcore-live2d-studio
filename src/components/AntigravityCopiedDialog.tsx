@@ -7,6 +7,7 @@ import { DISCORD_URL, DiscordLogoIcon, QQ_GROUP_URL, QQLogoIcon } from './BrandL
 const HELP_CTA: Record<Locale, string> = {
   'zh-CN': '进 QQ 群交流 / 求助',
   'zh-TW': '進 QQ 群交流 / 求助',
+  es: 'Únete a Discord para pedir ayuda',
   en: 'Join Discord for help',
   ja: 'Discord で相談する',
   ko: 'Discord에서 질문하기',

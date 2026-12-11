@@ -37,6 +37,7 @@ const PIECES: Piece[] = (rawPieces as PieceRecord[]).map((piece) => ({
 const FILTER_LABELS: Record<Locale, Record<Platform, string>> = {
   'zh-CN': { all: '全部', bilibili: 'B站', x: 'X', github: 'GitHub' },
   'zh-TW': { all: '全部', bilibili: 'B站', x: 'X', github: 'GitHub' },
+  es: { all: 'Todo', bilibili: 'Bilibili', x: 'X', github: 'GitHub' },
   en: { all: 'All', bilibili: 'Bilibili', x: 'X', github: 'GitHub' },
   ja: { all: 'すべて', bilibili: 'Bilibili', x: 'X', github: 'GitHub' },
   ko: { all: '전체', bilibili: 'Bilibili', x: 'X', github: 'GitHub' },
@@ -75,6 +76,16 @@ const COPY: Record<Locale, Copy> = {
     all: '討論串裡的全部作品',
     close: '收起',
     copyPrompt: '複製 Prompt 到 Antigravity',
+  },
+  es: {
+    title: 'Taller',
+    hint: 'Personajes creados con este proyecto',
+    submit: 'Publica un video o imagen en Bilibili o X y menciona al autor en los comentarios',
+    biliComment: 'Comentarios en Bilibili',
+    xComment: 'Comentarios en X',
+    all: 'Todas las obras del hilo',
+    close: 'Cerrar',
+    copyPrompt: 'Copiar prompt para Antigravity',
   },
   en: {
     title: 'Workshop',

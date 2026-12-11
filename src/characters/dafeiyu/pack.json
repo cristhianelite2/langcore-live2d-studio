@@ -6,7 +6,10 @@
   "assetBase": "./characters/dafeiyu",
   "rig": "rig.json",
   "avatar": {
-    "candidates": ["avatar.png", "parts/face_base.png"],
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
     "badgeStyle": "portrait"
   },
   "render": {
@@ -21,6 +24,7 @@
       "icon": "🪖",
       "attach": "head",
       "label": {
+        "es": "Sombrero de palangana",
         "zh-CN": "头顶铁盆",
         "zh-TW": "頭頂鐵盆",
         "en": "Iron Basin Hat",
@@ -34,6 +38,7 @@
       "icon": "🍚",
       "attach": "hand_R",
       "label": {
+        "es": "Cuenco de arroz",
         "zh-CN": "热气白米饭",
         "zh-TW": "熱氣白米飯",
         "en": "White Rice Bowl",
@@ -47,6 +52,7 @@
       "icon": "🥣",
       "attach": "hand_L",
       "label": {
+        "es": "Palangana de arroz",
         "zh-CN": "要饭铁盆",
         "zh-TW": "要飯鐵盆",
         "en": "Rice Basin",
@@ -60,6 +66,7 @@
       "icon": "🐋",
       "attach": "shoulder_R",
       "label": {
+        "es": "Peluche de ballena",
         "zh-CN": "大肥鱼玩偶",
         "zh-TW": "大肥魚玩偶",
         "en": "Whale Plush",
@@ -73,6 +80,7 @@
       "icon": "⚠️",
       "attach": "head_float",
       "label": {
+        "es": "Servidor ocupado",
         "zh-CN": "服务器繁忙",
         "zh-TW": "伺服器繁忙",
         "en": "Server Busy",
@@ -86,6 +94,7 @@
       "icon": "💭",
       "attach": "head_float",
       "label": {
+        "es": "DeepThink",
         "zh-CN": "深度思考中",
         "zh-TW": "深度思考中",
         "en": "DeepThink",
@@ -97,6 +106,13 @@
   ],
   "license": "CC-BY-NC-ND-4.0",
   "i18n": {
+    "es": {
+      "name": "Dafeiyu",
+      "studioTitle": "Estudio Dafeiyu",
+      "tagline": "Ballena maid de DeepSeek · 55 partes (6 accesorios meme)",
+      "featureHint": "Sombrero de palangana, cuenco de arroz, Servidor ocupado y cola de ballena en 3 fases",
+      "keywords": "dafeiyu deepseek ballena maid aleta cola arroz accesorios cambiar personaje"
+    },
     "zh-CN": {
       "name": "大肥鱼",
       "studioTitle": "大肥鱼 Studio",

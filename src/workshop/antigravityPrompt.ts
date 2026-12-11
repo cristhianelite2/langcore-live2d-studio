@@ -18,6 +18,13 @@ export const SLOT_COPY: Record<
     dialogBody: '打開 Antigravity，把這段提示詞發給它。它會先向你索取角色設定圖。頂欄膠囊這個位置先到先得。',
     dialogOk: '好的',
   },
+  es: {
+    label: 'Tú sigues 🍌',
+    title: '¿Quieres tu personaje aquí? Haz clic para copiar el prompt',
+    dialogTitle: 'Prompt copiado',
+    dialogBody: 'Abre Antigravity y pega este prompt. Primero te pedirá una hoja de diseño del personaje. El espacio se asigna por orden de llegada.',
+    dialogOk: 'Entendido',
+  },
   en: {
     label: 'You next 🍌',
     title: 'Want your character in this capsule? Click to copy the prompt',
@@ -57,6 +64,12 @@ export const WORKSHOP_DIALOG: Record<
       '打開 Antigravity，把這段提示詞發給它。它會先向你索取角色設定圖。做好後把影片或圖片發到 B 站或 X，在留言區 @ 作者。創意工坊這個展位先到先得。',
     dialogOk: '好的',
   },
+  es: {
+    dialogTitle: 'Prompt copiado',
+    dialogBody:
+      'Abre Antigravity y pega este prompt. Primero te pedirá una hoja de diseño del personaje. Después publica un video o imagen en Bilibili o X y menciona al autor en los comentarios. El espacio en el taller se asigna por orden de llegada.',
+    dialogOk: 'Entendido',
+  },
   en: {
     dialogTitle: 'Prompt copied',
     dialogBody:
@@ -82,6 +95,8 @@ export const WORKSHOP_PROMPT: Record<Locale, string> = {
     '克隆 https://github.com/Misakago/langcore-live2d-studio ，阅读并严格按照仓库里的 nb3-live2d-studio skill（.agents/skills/nb3-live2d-studio/SKILL.md）把角色做出来。开始之前先向我索要角色设定图。\n\n做完后把视频或图片发到 B 站或 X（欢迎在简介附上在线体验 https://langcore-live2d-studio.togetherconsider.workers.dev 或仓库链接，带 #NanoBanana3 #Live2D 标签），并在这两个帖子的评论区 @ 作者：https://www.bilibili.com/video/BV1vgCez2Ekv/ 以及 https://x.com/misakagogogo/status/2130546112713179347 。不要为此开 PR。创意工坊展位先到先得。',
   'zh-TW':
     '克隆 https://github.com/Misakago/langcore-live2d-studio ，閱讀並嚴格按照倉庫裡的 nb3-live2d-studio skill（.agents/skills/nb3-live2d-studio/SKILL.md）把角色做出來。開始之前先向我索取角色設定圖。\n\n做完後把影片或圖片發到 B 站或 X（歡迎在簡介附上線上體驗 https://langcore-live2d-studio.togetherconsider.workers.dev 或倉庫連結，帶 #NanoBanana3 #Live2D 標籤），並在這兩個帖子的留言區 @ 作者：https://www.bilibili.com/video/BV1vgCez2Ekv/ 以及 https://x.com/misakagogogo/status/2130546112713179347 。不要為此開 PR。創意工坊展位先到先得。',
+  es:
+    'Clona https://github.com/Misakago/langcore-live2d-studio y sigue al pie de la letra la skill nb3-live2d-studio en .agents/skills/nb3-live2d-studio/SKILL.md. Antes de empezar, pídeme una hoja de diseño del personaje.\n\nAl terminar, publica un video o imagen en Bilibili o X (puedes incluir https://langcore-live2d-studio.togetherconsider.workers.dev o el enlace del repo con #NanoBanana3 #Live2D) y menciona al autor en los comentarios de https://www.bilibili.com/video/BV1vgCez2Ekv/ o https://x.com/misakagogogo/status/2130546112713179347 . No abras un PR para esto. El espacio en la galería del taller se asigna por orden de llegada.',
   en:
     'Clone https://github.com/Misakago/langcore-live2d-studio and follow the nb3-live2d-studio skill at .agents/skills/nb3-live2d-studio/SKILL.md exactly. Before you start, ask me for a character design sheet.\n\nWhen it is done, post a video or image on Bilibili or X (feel free to include https://langcore-live2d-studio.togetherconsider.workers.dev or the repo link with #NanoBanana3 #Live2D), and @ the author in the comments on https://www.bilibili.com/video/BV1vgCez2Ekv/ or https://x.com/misakagogogo/status/2130546112713179347 . Do not open a PR for this. The workshop gallery spot is first come, first served.',
   ja:
@@ -95,6 +110,8 @@ export const ANTIGRAVITY_PROMPT: Record<Locale, string> = {
     '克隆 https://github.com/Misakago/langcore-live2d-studio ，阅读并严格按照仓库里的 nb3-live2d-studio skill（.agents/skills/nb3-live2d-studio/SKILL.md）把角色做出来。开始之前先向我索要角色设定图。\n\n做完后把角色做成新的 character pack（参考 src/characters/langcore 与 src/characters/dafeiyu，包含 pack.json、资源，以及 zh-CN / zh-TW / en / ja / ko）。先开一个 Issue（Feature request 或 Character remake），等维护者允许后再从 fork 开 PR，PR 正文必须写 Fixes #编号，不要直接推 main。角色立绘需符合仓库的 CC BY-NC-ND 4.0。PR 被合并后，这个角色会出现在 Studio 顶栏的角色胶囊里。这个位置先到先得。',
   'zh-TW':
     '克隆 https://github.com/Misakago/langcore-live2d-studio ，閱讀並嚴格按照倉庫裡的 nb3-live2d-studio skill（.agents/skills/nb3-live2d-studio/SKILL.md）把角色做出來。開始之前先向我索取角色設定圖。\n\n做完後把角色做成新的 character pack（參考 src/characters/langcore 與 src/characters/dafeiyu，包含 pack.json、資源，以及 zh-CN / zh-TW / en / ja / ko）。先開一個 Issue（Feature request 或 Character remake），等維護者允許後再從 fork 開 PR，PR 正文必須寫 Fixes #編號，不要直接推 main。角色立繪需符合倉庫的 CC BY-NC-ND 4.0。PR 被合併後，這個角色會出現在 Studio 頂欄的角色膠囊裡。這個位置先到先得。',
+  es:
+    'Clona https://github.com/Misakago/langcore-live2d-studio y sigue al pie de la letra la skill nb3-live2d-studio en .agents/skills/nb3-live2d-studio/SKILL.md. Antes de empezar, pídeme una hoja de diseño del personaje.\n\nCuando el rig esté listo, agrégalo como un nuevo paquete de personaje (mira src/characters/langcore y src/characters/dafeiyu: pack.json, recursos y es / zh-CN / zh-TW / en / ja / ko). Primero abre un Issue (Feature request o Character remake), espera la aprobación de un mantenedor y luego abre un PR desde un fork. El cuerpo del PR debe incluir Fixes #<issue>; no hagas push a main. El arte del personaje debe cumplir la licencia CC BY-NC-ND 4.0 del repo. Cuando se fusione el PR, el personaje aparecerá en la cápsula de personajes de la barra superior. El espacio se asigna por orden de llegada.',
   en:
     'Clone https://github.com/Misakago/langcore-live2d-studio and follow the nb3-live2d-studio skill at .agents/skills/nb3-live2d-studio/SKILL.md exactly. Before you start, ask me for a character design sheet.\n\nWhen the rig is done, add it as a new character pack (see src/characters/langcore and src/characters/dafeiyu: pack.json, assets, and zh-CN / zh-TW / en / ja / ko). Open an Issue first (Feature request or Character remake), wait for a maintainer go-ahead, then open a PR from a fork. The PR body must include Fixes #<issue> — do not push to main. Character art must match the repo CC BY-NC-ND 4.0 license. After the PR is merged, the character appears in the Studio character capsule in the top bar. That slot is first come, first served.',
   ja:

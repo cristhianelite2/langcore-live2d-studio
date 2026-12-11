@@ -5,7 +5,7 @@ declare const CHARACTER_ID_BRAND: unique symbol;
 /** Branded character identifier created exclusively by the pack registry boundary. */
 export type CharacterId = string & { readonly [CHARACTER_ID_BRAND]: true };
 
-export type PackLocale = 'zh-CN' | 'zh-TW' | 'en' | 'ja' | 'ko';
+export type PackLocale = 'es' | 'zh-CN' | 'zh-TW' | 'en' | 'ja' | 'ko';
 
 export interface CharacterPackCopy {
   name: string;

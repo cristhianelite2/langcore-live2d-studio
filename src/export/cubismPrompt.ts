@@ -53,6 +53,19 @@ export const CUBISM_EXPORT_COPY: Record<
     close: '關閉',
     paletteKeywords: 'export psd cubism vtube studio moc3 expression 匯出 分層 表情 提示詞',
   },
+  es: {
+    button: 'A VTS',
+    buttonTitle: 'Exportar para VTube Studio: PSD por capas, expresiones y reglas para tu IA (la conversión automática requiere un PC con Windows)',
+    working: 'Exportando PSD…',
+    failed: 'Error al exportar',
+    dialogTitle: 'Exportado. Pásale el siguiente paso a tu IA',
+    dialogBody: (layers, expressions) =>
+      `El archivo contiene un PSD de ${layers} capas, ${expressions} archivos de expresión, las tablas de parámetros y las reglas para tu IA (AGENTS.md, en chino). Descomprímelo en un PC con Windows, abre tu asistente de programación con IA (Claude Code, Codex, ...) en esa carpeta y envíale el mensaje de abajo: descargará el kit de conversión (langcore-vts-kit), instalará lo que falte y convertirá el personaje en un modelo que VTube Studio puede cargar. La conversión automática solo funciona en Windows; en otros sistemas usa el PSD y PROMPT.md para riggear a mano en Cubism Editor.`,
+    copy: 'Copiar prompt',
+    copied: 'Copiado',
+    close: 'Cerrar',
+    paletteKeywords: 'exportar psd cubism vtube studio moc3 expresión capas prompt export',
+  },
   en: {
     button: 'To VTS',
     buttonTitle: 'Export for VTube Studio: layered PSD, expressions and rules for your AI (the automatic conversion needs a Windows PC)',
@@ -100,6 +113,8 @@ const KIT_PROMPT: Record<Locale, string> = {
     '这个文件夹是我从 LangCore Live2D Studio 导出的角色包，已经解压好了。请先完整读一遍文件夹里的 AGENTS.md，然后按里面的步骤把这个角色转成 VTube Studio 能加载的 Live2D 模型。要下载组件、要往 VTube Studio 里放文件之前先问我。做完后按 AGENTS.md 里「最后怎么汇报」那一节告诉我结果。',
   'zh-TW':
     '這個資料夾是我從 LangCore Live2D Studio 匯出的角色包，已經解壓好了。請先完整讀一遍資料夾裡的 AGENTS.md，然後按裡面的步驟把這個角色轉成 VTube Studio 能載入的 Live2D 模型。要下載元件、要往 VTube Studio 裡放檔案之前先問我。做完後按 AGENTS.md 裡「最后怎么汇报」那一節告訴我結果，用繁體中文回覆。',
+  es:
+    'Esta carpeta es un paquete de personaje que exporté de LangCore Live2D Studio y descomprimí. Lee AGENTS.md de esta carpeta de principio a fin (está en chino) y sigue sus pasos para convertir el personaje en un modelo Live2D que VTube Studio pueda cargar. Pregúntame antes de descargar cualquier componente y antes de copiar algo a VTube Studio. Al terminar, informa como indica la sección "最后怎么汇报" de AGENTS.md, en español.',
   en:
     'This folder is a character package I exported from LangCore Live2D Studio and unzipped. Read AGENTS.md in this folder from start to finish (it is written in Chinese), then follow its steps to turn the character into a Live2D model that VTube Studio can load. Ask me before downloading any component and before copying anything into VTube Studio. When you are done, report the way the section "最后怎么汇报" of AGENTS.md says, in English.',
   ja:

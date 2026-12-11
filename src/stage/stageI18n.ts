@@ -24,6 +24,29 @@ export interface StageCopy {
 }
 
 export const STAGE_COPY: Record<PackLocale, StageCopy> = {
+  es: {
+    castButton: 'Elenco',
+    castTitle: 'Personajes en escena',
+    castHint:
+      'Los personajes vinculados se mueven juntos con las expresiones, el cursor, el seguimiento facial y la voz. Los desvinculados mantienen su pose.',
+    mainBadge: 'Principal',
+    follow: 'Vinculado a los controles',
+    hold: 'Manteniendo pose',
+    mirror: 'Movimiento en espejo',
+    toFront: 'Traer al frente',
+    toBack: 'Enviar atrás',
+    remove: 'Quitar de la escena',
+    solo: 'Controlar solo este',
+    linkAll: 'Controlar todos juntos',
+    arrange: 'Ordenar automáticamente',
+    add: 'Agregar personaje',
+    castFull: 'Hasta {n} personajes en escena',
+    posX: 'Izquierda / derecha',
+    posY: 'Arriba / abajo',
+    size: 'Tamaño',
+    close: 'Cerrar',
+    guestLoadFailed: 'No se pudo cargar el personaje invitado: {msg}',
+  },
   'zh-CN': {
     castButton: '同台',
     castTitle: '同台角色',
